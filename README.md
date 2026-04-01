@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
+[![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-Skill-blue)](https://github.com/google-gemini/gemini-cli)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-green)](https://agentskills.io)
 
 <br>
@@ -21,7 +22,7 @@
 
 <br>
 
-提供同事的原材料（飞书消息、钉钉文档、邮件、截图）加上你的主观描述<br>
+提供同事的原材料（飞书消息、钉钉文档、邮件、截图、Google Workspace）加上你的主观描述<br>
 生成一个**真正能替他工作的 AI Skill**<br>
 用他的技术规范写代码，用他的语气回答问题，知道他什么时候会甩锅
 
@@ -40,6 +41,7 @@
 | 飞书（自动采集） | ✅ API | ✅ | ✅ | 输入姓名即可，全自动 |
 | 钉钉（自动采集） | ⚠️ 浏览器 | ✅ | ✅ | 钉钉 API 不支持历史消息 |
 | Slack（自动采集） | ✅ API | — | — | 需管理员安装 Bot；免费版限 90 天 |
+| Google Workspace | ✅ Gmail | ✅ Drive | — | 需 OAuth 授权 |
 | PDF | — | ✅ | — | 手动上传 |
 | 图片 / 截图 | ✅ | — | — | 手动上传 |
 | 飞书 JSON 导出 | ✅ | ✅ | — | 手动上传 |
@@ -50,6 +52,14 @@
 ---
 
 ## 安装
+
+### Gemini CLI (推荐)
+
+在 Gemini CLI 中直接安装：
+
+```bash
+/activate-skill https://github.com/titanwings/colleague-skill
+```
 
 ### Claude Code
 

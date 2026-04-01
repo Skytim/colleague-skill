@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
+[![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-Skill-blue)](https://github.com/google-gemini/gemini-cli)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-green)](https://agentskills.io)
 
 <br>
@@ -21,7 +22,7 @@ Your predecessor handed over, trying to condense three years into three pages?<b
 
 <br>
 
-Provide source materials (Feishu messages, DingTalk docs, emails, screenshots)<br>
+Provide source materials (Feishu messages, DingTalk docs, emails, screenshots, Google Workspace)<br>
 plus your subjective description of the person<br>
 and get an **AI Skill that actually works like them**
 
@@ -39,6 +40,8 @@ and get an **AI Skill that actually works like them**
 |--------|:--------:|:-----------:|:------------:|-------|
 | Feishu (auto) | ✅ API | ✅ | ✅ | Just enter a name, fully automatic |
 | DingTalk (auto) | ⚠️ Browser | ✅ | ✅ | DingTalk API doesn't support message history |
+| Slack (auto) | ✅ API | — | — | Admin install required; 90-day limit for free |
+| Google Workspace | ✅ Gmail | ✅ Drive | — | OAuth required |
 | PDF | — | ✅ | — | Manual upload |
 | Images / Screenshots | ✅ | — | — | Manual upload |
 | Feishu JSON export | ✅ | ✅ | — | Manual upload |
@@ -49,6 +52,14 @@ and get an **AI Skill that actually works like them**
 ---
 
 ## Install
+
+### Gemini CLI (Recommended)
+
+Install directly in Gemini CLI:
+
+```bash
+/activate-skill https://github.com/titanwings/colleague-skill
+```
 
 ### Claude Code
 
