@@ -2,6 +2,8 @@
 
 # colleague.skill
 
+[English](README_EN.md) | [简体中文](README.md) | [繁體中文](README_TW.md)
+
 > *"You AI guys are traitors to the codebase — you've already killed frontend, now you're coming for backend, QA, ops, infosec, chip design, and eventually yourselves and all of humanity"*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
