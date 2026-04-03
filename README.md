@@ -2,6 +2,8 @@
 
 # 同事.skill
 
+[English](README_EN.md) | [简体中文](README.md) | [繁體中文](README_TW.md)
+
 > *"你们搞大模型的就是码奸，你们已经害死前端兄弟了，还要害死后端兄弟，测试兄弟，运维兄弟，害死网安兄弟，害死ic兄弟，最后害死自己害死全人类"*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)

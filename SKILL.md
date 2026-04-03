@@ -7,9 +7,11 @@ user-invocable: true
 allowed-tools: Read, Write, Edit, Bash
 ---
 
-> **Language / 语言**: This skill supports both English and Chinese. Detect the user's language from their first message and respond in the same language throughout. Below are instructions in both languages — follow the one matching the user's language.
+> **Language / 語言**: This skill supports English, Simplified Chinese, and Traditional Chinese. Detect the user's language from their first message and respond in the same language throughout. Below are instructions in both languages — follow the one matching the user's language.
 >
-> 本 Skill 支持中英文。根据用户第一条消息的语言，全程使用同一语言回复。下方提供了两种语言的指令，按用户语言选择对应版本执行。
+> **Prompt Files**: Use the corresponding subdirectory in `prompts/` based on the user's language: `prompts/en/` for English, `prompts/zh-TW/` for Traditional Chinese, and `prompts/zh-CN/` for Simplified Chinese.
+>
+> **Prompt 模板目录**: 根据用户语言使用 `prompts/` 下对应的子目录：英文使用 `prompts/en/`，繁体中文使用 `prompts/zh-TW/`，简体中文使用 `prompts/zh-CN/`。
 
 # 同事.skill 创建器（Claude Code & Gemini CLI 版）
 

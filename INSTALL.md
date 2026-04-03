@@ -231,7 +231,61 @@ python3 tools/skill_writer.py --action list --base-dir ./colleagues
 
 ---
 
-## 目录结构说明
+---
+
+## Google Workspace 自动采集配置
+
+### 前置条件
+
+- Python 3.9+
+- Google Workspace 账号（拥有 Gmail / Drive 读取权限）
+- `pip3 install google-api-python-client google-auth-oauthlib google-auth-httplib2 google-auth`
+
+---
+
+### 步骤 1：创建 Google Cloud 项目
+
+1. 前往 [Google Cloud Console](https://console.cloud.google.com/)
+2. **创建项目** (New Project)
+3. 搜索並啟用：
+   - **Gmail API**
+   - **Google Drive API**
+
+---
+
+### 步骤 2：配置 OAuth 同意螢幕
+
+1. 進入 **APIs & Services** → **OAuth consent screen**
+2. 選擇 **Internal** (如果你的賬號在企業組織中) 或 **External**
+3. 填寫 App Name (如 `colleague-skill-collector`)，添加聯絡電子郵件
+4. **Scopes**：添加以下權限
+   - `../auth/gmail.readonly`
+   - `../auth/drive.metadata.readonly`
+   - `../auth/drive.readonly`
+
+---
+
+### 步驟 3：創建 OAuth 2.0 憑據
+
+1. 進入 **Credentials** → **Create Credentials** → **OAuth client ID**
+2. **Application type** 選擇 **Desktop App**
+3. 點擊 **Create**，下載 JSON 文件，並重命名為 `credentials.json`
+4. 將 `credentials.json` 放在 `tools/` 目錄下
+
+---
+
+### 步驟 4：首次運行授權
+
+```bash
+python3 tools/google_auto_collector.py --setup
+```
+
+這會打開瀏覽器引導你進行 OAuth 2.0 授權，成功後會生成 `~/.colleague-skill/google_token.json`。
+
+---
+
+## 目录结构
+说明
 
 本项目整个 repo 就是一个 skill 目录（AgentSkills 标准格式）：
 
